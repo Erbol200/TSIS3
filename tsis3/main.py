@@ -1,7 +1,7 @@
 import pygame
 
 import random
-from tsis3.racer import Player, Enemy
+from racer import Player, Enemy
 
 pygame.init()
 screen = pygame.display.set_mode((400, 600))
